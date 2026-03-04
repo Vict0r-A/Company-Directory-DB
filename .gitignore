@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.idea/
+.vscode/
+dist/
+target/
+node_modules/
+coverage/
+*.log
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+backend_notes.txt
+frontend_notes.txt

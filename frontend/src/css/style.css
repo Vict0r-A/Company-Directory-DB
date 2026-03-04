@@ -1,0 +1,69 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle at 10% 20%, #eaf2ff 0%, #f9fbff 45%, #ffffff 100%);
+  color: #1f2937;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+  background-color: #ffffff;
+}
+
+.app-preloader {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #f2f8ff 0%, #ffffff 100%);
+  z-index: 3000;
+}
+
+.btn.ui-primary {
+  border-color: #1f6feb;
+  background-color: #1f6feb;
+  color: #fff;
+}
+
+.btn.ui-primary:hover,
+.btn.ui-primary:focus {
+  border-color: #1856b8;
+  background-color: #1856b8;
+  color: #fff;
+}
+
+.btn.ui-neutral {
+  border-color: #e9edf5;
+  background-color: #e9edf5;
+  color: #1f2937;
+}
+
+.btn.ui-neutral:hover,
+.btn.ui-neutral:focus {
+  border-color: #d9e1ef;
+  background-color: #d9e1ef;
+  color: #1f2937;
+}
+
+.btn.ui-danger {
+  border-color: #c0392b;
+  background-color: #c0392b;
+  color: #fff;
+}
+
+.btn.ui-danger:hover,
+.btn.ui-danger:focus {
+  border-color: #962d23;
+  background-color: #962d23;
+  color: #fff;
+}
+
+.employee-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1px solid #d9e1ef;
+}
