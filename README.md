@@ -3,7 +3,7 @@ Company Directory Database full-stack, responsive web application. Allows the ad
 
 ### App in action
  
-[View the live demo here](http://18.133.123.200:55173/)
+[View the live demo here](http://35.176.239.169:55173/)
 
 
 ## Company User View
